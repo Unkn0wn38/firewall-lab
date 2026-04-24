@@ -1,0 +1,13 @@
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-04-05 14:31 MSK
+Nmap scan report for 192.168.56.101
+Host is up (0.00038s latency).
+Not shown: 65532 filtered tcp ports (no-response)
+
+PORT    STATE SERVICE  VERSION
+22/tcp  open  ssh      OpenSSH 9.6p1 Ubuntu 3ubuntu13 (Ubuntu Linux; protocol 2.0)
+80/tcp  open  http     nginx 1.24.0 (Ubuntu)
+
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 21.57 seconds
